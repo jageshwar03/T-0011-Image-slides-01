@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Swiper Image Slider</title>
+  <link rel="stylesheet" href="style.css">
+
+  <!-- Swiper CSS -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css"/>
+
+  <!-- <style>
+x
+  </style> -->
+</head>
+<body>
+
+<!-- Slider main container -->
+<div class="swiper mySwiper">
+  <div class="swiper-wrapper">
+
+    <!-- 5 Slides -->
+    <div class="swiper-slide"><img src="./Images/image4.png" alt=""></div>
+    <div class="swiper-slide"><img src="./Images/image3.png" alt=""></div>
+    <div class="swiper-slide"><img src="./Images/image2.png" alt=""></div>
+    <div class="swiper-slide"><img src="./Images/image1.png" alt=""></div>
+    <div class="swiper-slide"><img src="./Images/image3.png" alt=""></div>
+
+  </div>
+
+  <!-- Pagination dots -->
+  <div class="swiper-pagination"></div>
+
+  <!-- Navigation arrows -->
+  <div class="swiper-button-next"></div>
+  <div class="swiper-button-prev"></div>
+</div>
+
+
+<!-- Swiper JS -->
+<script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+
+<script>
+  var swiper = new Swiper(".mySwiper", {
+    loop: true,             // infinite loop
+    autoplay: {
+      delay: 2000,          // slide change every 2 sec
+      disableOnInteraction: false,
+    },
+    pagination: {
+      el: ".swiper-pagination",
+      clickable: true,
+    },
+    navigation: {
+      nextEl: ".swiper-button-next",
+      prevEl: ".swiper-button-prev",
+    },
+    speed: 2000,             // transition speed
+  });
+</script>
+
+</body>
+</html>
